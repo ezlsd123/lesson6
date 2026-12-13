@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Book Donation</title>
+</head>
+<body>
+    <h1>Book Donation Form</h1>
+    <fieldset>
+        <legend>Doner Details</legend>
+        <label>your name</label>
+        <input type="text" id="name"placeholder="enter your full name"><br>
+        <label>Doner ID</label>
+        <input type="password" id="pid" placeholder="enter your ID"><br>
+        <label>donation date</label>
+        <input type="date" id="dob"><br>
+    </fieldset>
+    <fieldset>
+        <legend>Book Details</legend>
+        <label>Which type of Book do you have?</label>
+        <select id="book">
+        <option value="">which type of book do you have?</option>
+        <option value="fictonal">fictonal</option>
+        <option value="non fictonal">non fictonal</option>
+        <option value="science">science</option>
+        <option value="history">history</option>
+        <option value="education">education</option>
+        </select><br>
+
+        <label>what conditon is it in?</label><br>
+        <input type="radio" name="conditon" value="used">used<br>
+       <input type="radio" name="conditon" value="good">good<br>
+        <input type="radio" name="conditon" value="new">new<br>
+
+        <label>any notes about the book?</label><br>
+        <textarea id="notes"row="3" cols="35" placeholder="e.g did youlike the book?"></textarea>
+
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Drop off Day</legend>
+        <input type="checkbox" name="mon" value="Monday"> Monday<br>
+        <input type="checkbox" name="mon" value="tuesday"> Tuesday<br>
+        <input type="checkbox" name="mon" value="Tuesday"> Wednesday<br>
+        <input type="checkbox" name="mon" value="saturnday"> Saturnday<br>
+        <input type="submit" value="Book Donation Form">
+    </fieldset>
+    
+</body>
+</html>
